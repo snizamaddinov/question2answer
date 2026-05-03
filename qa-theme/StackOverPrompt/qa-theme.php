@@ -139,9 +139,9 @@ class qa_html_theme extends qa_html_theme_base
 	{
 		$this->output('<div class="qam-main-nav-wrapper clearfix">');
 		$this->output('<div class="sb-toggle-left qam-menu-toggle"><i class="icon-th-list"></i></div>');
-		$this->nav_user_search();
 		$this->logo();
 		$this->nav('main');
+		$this->nav_user_search();
 		$this->output('</div>');
 		$this->nav('sub');
 	}
