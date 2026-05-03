@@ -1,0 +1,14 @@
+.git
+.gitignore
+.gitattributes
+.DS_Store
+.env
+.env.*
+!.env.example
+*.md
+LICENSE
+CONTRIBUTING.md
+qa-tests/
+docker-compose*.yml
+.dockerignore
+phpinfo.php

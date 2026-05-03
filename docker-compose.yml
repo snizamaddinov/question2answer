@@ -1,0 +1,29 @@
+networks:
+  db:
+    external: true
+    name: DATABASE_NETWORK
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    ports:
+      - "${APP_PORT:-9999}:8080"
+    environment:
+      QA_MYSQL_HOSTNAME: ${QA_MYSQL_HOSTNAME}
+      QA_MYSQL_PORT: ${QA_MYSQL_PORT:-3306}
+      QA_MYSQL_USERNAME: ${QA_MYSQL_USERNAME}
+      QA_MYSQL_PASSWORD: ${QA_MYSQL_PASSWORD}
+      QA_MYSQL_DATABASE: ${QA_MYSQL_DATABASE}
+    volumes:
+      - qa_cache:/var/www/html/qa-cache
+    security_opt:
+      - no-new-privileges:true
+    networks:
+      - default
+      - db
+
+volumes:
+  qa_cache:

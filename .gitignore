@@ -15,3 +15,9 @@
 ehthumbs.db
 Thumbs.db
 .idea/
+
+# Docker env
+.env
+
+# Debug — never commit
+/phpinfo.php
