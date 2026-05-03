@@ -392,7 +392,7 @@ blockquote p { margin: 0; font-style: italic; color: #64748B; }
 .qam-account-items {
 	background: #0F172A;
 	border: 1px solid #1E293B;
-	border-radius: 0 0 8px 8px;
+	border-radius: 8px 8px 8px 8px;
 	display: none;
 	position: absolute;
 	right: 0; top: 56px;
