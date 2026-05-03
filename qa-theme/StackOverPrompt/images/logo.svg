@@ -1,0 +1,39 @@
+<svg width="1280" height="320" viewBox="0 0 1280 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">stackoverprompt.com logo</title>
+  <desc id="desc">A logo with stacked chat cards, a prompt symbol, AI sparkles, and the stackoverprompt.com wordmark.</desc>
+  <defs>
+    <linearGradient id="blueGradient" x1="105" y1="78" x2="238" y2="226" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#008BFF"/>
+      <stop offset="1" stop-color="#005CE6"/>
+    </linearGradient>
+    <linearGradient id="purpleGradient" x1="55" y1="116" x2="202" y2="276" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#4F46E5"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="12" stdDeviation="10" flood-color="#0F172A" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <g transform="translate(48 42)">
+    <path d="M23 91C23 76.0883 35.0883 64 50 64H170C184.912 64 197 76.0883 197 91V186C197 200.912 184.912 213 170 213H92L50 253V213C35.0883 213 23 200.912 23 186V91Z" fill="url(#purpleGradient)"/>
+    <path d="M55 63C55 48.0883 67.0883 36 82 36H206C220.912 36 233 48.0883 233 63V161C233 175.912 220.912 188 206 188H123L82 229V188C67.0883 188 55 175.912 55 161V63Z" fill="url(#blueGradient)"/>
+    <path d="M93 30C93 14.536 105.536 2 121 2H266C281.464 2 294 14.536 294 30V138C294 153.464 281.464 166 266 166H175L121 218V166C105.536 166 93 153.464 93 138V30Z" fill="white" filter="url(#softShadow)"/>
+    <path d="M93 30C93 14.536 105.536 2 121 2H266" stroke="#E2E8F0" stroke-width="4" stroke-linecap="round"/>
+    <path d="M294 54V138C294 153.464 281.464 166 266 166H175L121 218V166C105.536 166 93 153.464 93 138" stroke="#E2E8F0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <path d="M139 62L174 91L139 120" stroke="#111827" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M184 123H231" stroke="#111827" stroke-width="12" stroke-linecap="round"/>
+    <path d="M139 160H246" stroke="#D1D5DB" stroke-width="10" stroke-linecap="round"/>
+    <path d="M139 187H214" stroke="#D1D5DB" stroke-width="10" stroke-linecap="round"/>
+
+    <path d="M247 42L256 67L281 76L256 85L247 110L238 85L213 76L238 67L247 42Z" fill="#0A7CFF"/>
+    <path d="M285 14L291 31L308 37L291 43L285 60L279 43L262 37L279 31L285 14Z" fill="#0A7CFF"/>
+  </g>
+
+  <g font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-weight="800">
+    <text x="390" y="194" font-size="92" letter-spacing="-4" fill="#111827">stackover</text>
+    <text x="782" y="194" font-size="92" letter-spacing="-4" fill="#0A7CFF">prompt</text>
+    <text x="1102" y="194" font-size="72" letter-spacing="-3" fill="#111827">.com</text>
+  </g>
+</svg>
