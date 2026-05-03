@@ -1,0 +1,10 @@
+{
+	"name": "StackOverPrompt",
+	"description": "Modern minimal theme for stackoverprompt.com",
+	"version": "1.0",
+	"date": "2026-05-03",
+	"author": "stackoverprompt.com",
+	"author_uri": "https://stackoverprompt.com",
+	"license": "GPLv2",
+	"min_q2a": "1.7"
+}

@@ -1,0 +1,32 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">stackoverprompt icon</title>
+  <desc id="desc">Stacked chat cards with a prompt symbol and AI sparkles.</desc>
+  <defs>
+    <linearGradient id="blueGradient" x1="167" y1="134" x2="384" y2="376" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#008BFF"/>
+      <stop offset="1" stop-color="#005CE6"/>
+    </linearGradient>
+    <linearGradient id="purpleGradient" x1="72" y1="194" x2="310" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#4F46E5"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#0F172A" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <rect width="512" height="512" rx="96" fill="white"/>
+  <path d="M52 181C52 151.177 76.1766 127 106 127H296C325.823 127 350 151.177 350 181V331C350 360.823 325.823 385 296 385H176L106 452V385C76.1766 385 52 360.823 52 331V181Z" fill="url(#purpleGradient)"/>
+  <path d="M104 133C104 103.177 128.177 79 158 79H356C385.823 79 410 103.177 410 133V291C410 320.823 385.823 345 356 345H223L158 410V345C128.177 345 104 320.823 104 291V133Z" fill="url(#blueGradient)"/>
+  <path d="M151 80C151 50.1766 175.177 26 205 26H416C445.823 26 470 50.1766 470 80V255C470 284.823 445.823 309 416 309H285L205 386V309C175.177 309 151 284.823 151 255V80Z" fill="white" filter="url(#softShadow)"/>
+  <path d="M151 80C151 50.1766 175.177 26 205 26H416" stroke="#E2E8F0" stroke-width="8" stroke-linecap="round"/>
+  <path d="M470 119V255C470 284.823 445.823 309 416 309H285L205 386V309C175.177 309 151 284.823 151 255" stroke="#E2E8F0" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <path d="M219 135L282 187L219 239" stroke="#111827" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M302 244H379" stroke="#111827" stroke-width="22" stroke-linecap="round"/>
+  <path d="M219 295H395" stroke="#D1D5DB" stroke-width="18" stroke-linecap="round"/>
+  <path d="M219 339H340" stroke="#D1D5DB" stroke-width="18" stroke-linecap="round"/>
+
+  <path d="M393 89L407 128L446 142L407 156L393 195L379 156L340 142L379 128L393 89Z" fill="#0A7CFF"/>
+  <path d="M451 42L461 71L490 81L461 91L451 120L441 91L412 81L441 71L451 42Z" fill="#0A7CFF"/>
+</svg>
