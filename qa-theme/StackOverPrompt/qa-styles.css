@@ -803,9 +803,6 @@ input[type="submit"], button { cursor: pointer; text-align: center; }
 
 .qa-form-tall-text { width: 100%; }
 .qa-form-tall-number, .qa-form-wide-number { width: 60px; }
-.qa-form-tall-note, .qa-form-wide-note { color: #64748B; font-size: 0.8em; }
-.qa-form-tall-note { margin: 8px 0 4px; }
-
 .qa-form-tall-button, .qa-form-wide-button, .qa-form-basic-button {
 	-webkit-appearance: none;
 	padding: 9px 18px;
@@ -829,7 +826,154 @@ input[type="submit"], button { cursor: pointer; text-align: center; }
 .qa-form-tall-prefix, .qa-form-wide-prefix,
 .qa-form-tall-suffix, .qa-form-wide-suffix { color: #64748B; font-size: 0.875em; }
 
-.qa-form-wide-label { font-weight: 600; font-size: 0.875em; min-width: 140px; display: inline-block; }
+/* ===== form table layout (wide / tall) ===== */
+.qa-form-wide-table,
+.qa-form-tall-table {
+	width: 100%;
+	border-collapse: collapse;
+}
+
+.qa-form-wide-label,
+.qa-form-tall-label {
+	padding: 8px 12px 4px 0;
+	font-weight: 600;
+	font-size: 0.875em;
+	color: #374151;
+	vertical-align: top;
+	white-space: nowrap;
+}
+
+.qa-form-wide-label {
+	min-width: 160px;
+	border-top: 1px solid #F1F5F9;
+	border-bottom: 1px solid #F1F5F9;
+}
+
+.qa-form-wide-data,
+.qa-form-tall-data {
+	padding: 4px 0 8px;
+	vertical-align: top;
+}
+
+.qa-form-wide-data {
+	border-top: 1px solid #F1F5F9;
+	border-bottom: 1px solid #F1F5F9;
+}
+
+.qa-form-tall-spacer {
+	display: block;
+	margin: 12px 0;
+	padding: 0;
+	border-top: 1px solid #E2E8F0;
+	line-height: 0;
+}
+
+/* ===== form errors — make them unmissable ===== */
+.qa-form-tall-error,
+.qa-form-wide-error {
+	display: block;
+	margin-top: 5px;
+	padding: 6px 10px 6px 32px;
+	background: #FEF2F2 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23EF4444' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cline x1='12' y1='8' x2='12' y2='12'/%3E%3Cline x1='12' y1='16' x2='12.01' y2='16'/%3E%3C/svg%3E") 10px 50% no-repeat;
+	border: 1px solid #FECACA;
+	border-radius: 6px;
+	color: #B91C1C;
+	font-size: 0.8em;
+	font-weight: 500;
+	line-height: 1.4;
+}
+
+/* when used as a <span> inside a table cell (wide form, multi-column) */
+span.qa-form-wide-error,
+span.qa-form-tall-error {
+	display: inline-block;
+}
+
+/* ===== form ok / success message ===== */
+.qa-form-tall-ok,
+.qa-form-wide-ok {
+	display: block;
+	margin-top: 5px;
+	padding: 8px 12px 8px 32px;
+	background: #F0FDF4 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%2310B981' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E") 10px 50% no-repeat;
+	border: 1px solid #A7F3D0;
+	border-radius: 6px;
+	color: #065F46;
+	font-size: 0.875em;
+	font-weight: 500;
+}
+
+/* ===== input error state ===== */
+.qa-form-tall-data input:invalid,
+.qa-form-wide-data input:invalid {
+	border-color: #FECACA;
+}
+
+/* ===== form button variants ===== */
+.qa-form-tall-button-save,
+.qa-form-wide-button-save,
+.qa-form-wide-button-saverecalc,
+.qa-form-tall-button-ask,
+.qa-form-tall-button-answer {
+	background: #10B981;
+}
+.qa-form-tall-button-save:hover, .qa-form-wide-button-save:hover,
+.qa-form-wide-button-saverecalc:hover,
+.qa-form-tall-button-ask:hover, .qa-form-tall-button-answer:hover {
+	background: #059669;
+}
+
+.qa-form-tall-button-cancel,
+.qa-form-wide-button-cancel {
+	background: #64748B;
+}
+.qa-form-tall-button-cancel:hover,
+.qa-form-wide-button-cancel:hover {
+	background: #475569;
+}
+
+.qa-form-tall-button-login { background: #0A7CFF; }
+.qa-form-tall-button-login:hover { background: #005CE6; }
+
+.qa-form-tall-button a, .qa-form-tall-button a:hover,
+.qa-form-wide-button a, .qa-form-wide-button a:hover,
+.qa-form-basic-button a, .qa-form-basic-button a:hover { color: #fff; }
+
+@media (max-width: 767px) {
+	.qa-form-tall-button, .qa-form-wide-button, .qa-form-basic-button {
+		width: 100%; display: block; margin-bottom: 8px !important;
+	}
+}
+
+/* ===== form help tooltip ===== */
+.qa-form-tall-help,
+.qa-form-wide-help {
+	display: inline-flex;
+	align-items: center; justify-content: center;
+	width: 16px; height: 16px;
+	margin-left: 4px;
+	border-radius: 50%;
+	background: #CBD5E1;
+	color: #475569;
+	font-size: 10px;
+	font-weight: 700;
+	line-height: 1;
+	cursor: help;
+	vertical-align: middle;
+	transition: background 0.15s;
+}
+.qa-form-tall-help:hover,
+.qa-form-wide-help:hover { background: #0A7CFF; color: #fff; }
+
+/* ===== form note (non-error hint below field) ===== */
+.qa-form-tall-note,
+.qa-form-wide-note {
+	display: block;
+	margin-top: 3px;
+	color: #64748B;
+	font-size: 0.78em;
+	line-height: 1.4;
+}
 
 /* ===== ask / post form ===== */
 .qa-ask-title-field { width: 100%; }
